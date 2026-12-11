@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MacroMaster</string>
+    <string name="accessibility_description">Executa toques e pressionamentos configurados pelo usuário quando o serviço está ativado.</string>
+</resources>
